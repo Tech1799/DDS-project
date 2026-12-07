@@ -1,7 +1,5 @@
 # AI-assisted horizontal fragmentation
 
-CSCI 7785 · Option 2 · [GitHub repository](https://github.com/Tech1799/DDS-project)
-
 Use Node.js 24 from the repository root. Node supplies SQLite. Run in this order:
 
 ```sh
